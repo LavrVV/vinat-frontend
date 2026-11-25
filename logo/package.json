@@ -1,0 +1,14 @@
+{
+  "name": "vinat-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VINAT — фирменный знак: исходники SVG и рендер растровых превью",
+  "scripts": {
+    "render": "node render.js 2400",
+    "render:sm": "node render.js 1200",
+    "preview:open": "node render.js 2400"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

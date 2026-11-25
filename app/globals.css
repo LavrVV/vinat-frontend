@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #ffffff;
+  --fg: #0c0d0f;
+  --surface: #f4f4f5;
+  --muted: #52525b;
+  --line: #e4e4e7;
+  --hero: #1e1f24;
+}
+
+.dark {
+  --bg: #17181c;
+  --fg: #e8e8ea;
+  --surface: #1f2025;
+  --muted: #a3a4ac;
+  --line: #2e3037;
+  --hero: #22242b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-hero: var(--hero);
+  --color-brand: #ffcc00;
+  --color-ink: #0c0d0f;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::selection {
+  background: #ffcc00;
+  color: #0c0d0f;
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}

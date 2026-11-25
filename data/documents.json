@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "new-document-1",
+    "title": "Новый документ",
+    "description": "232",
+    "pdf": "/pdfs/documents/new-document-1.pdf"
+  },
+  {
+    "slug": "new-document-2",
+    "title": "Новый документ 2",
+    "description": "",
+    "pdf": "/pdfs/documents/new-document-2.pdf"
+  },
+  {
+    "slug": "new-document-3",
+    "title": "Новый документ 3",
+    "description": "",
+    "pdf": "/pdfs/documents/new-document-3.pdf"
+  },
+  {
+    "slug": "new-document-4",
+    "title": "Новый документ 4",
+    "description": "",
+    "pdf": "/pdfs/documents/new-document-4.pdf"
+  },
+  {
+    "slug": "new-document-5",
+    "title": "Новый документ 5",
+    "description": "",
+    "pdf": "/pdfs/documents/new-document-5.pdf"
+  }
+]

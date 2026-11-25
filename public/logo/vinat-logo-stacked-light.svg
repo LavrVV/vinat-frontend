@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 345" width="475" height="345" role="img" aria-label="VINAT">
+  <title>VINAT</title>
+  <rect width="475" height="345" fill="#FFFFFF"/>
+  <g transform="translate(169.3,20) scale(0.62)">
+    <path fill="#FFCC00" fill-rule="evenodd" d="M208.66,102.5 L159.33,187.94 L60.67,187.94 L11.34,102.5 L60.67,17.06 L159.33,17.06 Z M191.34,102.5 L150.67,172.94 L69.33,172.94 L28.66,102.5 L69.33,32.06 L150.67,32.06 Z"/>
+    <path fill="#0C0D0F" d="M110,40.5 L140.21,109.22 A33,33 0 1 1 79.79,109.22 Z"/>
+  </g>
+  <g transform="translate(20,180)">
+    <path fill="#FFCC00" d="M0,0 L24,0 L45,62 L66,0 L90,0 L57,100 L33,100 Z"/>
+    <path fill="#0C0D0F" d="M112,0 H136 V100 H112 Z"/>
+    <path fill="#0C0D0F" d="M158,100 V0 H182 L216,55 V0 H240 V100 H216 L182,45 V100 Z"/>
+    <path fill="#0C0D0F" fill-rule="evenodd" d="M262,100 L311,0 L360,100 L337.93,100 L332.05,88 L289.95,88 L284.07,100 Z M311,45.04 L322.25,68 L299.75,68 Z"/>
+    <path fill="#0C0D0F" d="M350,0 H435 V24 H404.5 V100 H380.5 V24 H350 Z"/>
+  </g>
+  <text x="237.5" y="312" fill="#0C0D0F" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="6">ПОЛИМЕРЫ</text>
+</svg>
