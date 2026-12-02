@@ -23,6 +23,14 @@ npm run partners # обрезать поля логотипов партнёро
 npm run partners:dark # тёмнотемные версии логотипов партнёров
 ```
 
+## Обновление зависимостей
+
+```bash
+npm i -g npm-check-updates
+ncu -u
+npm install
+```
+
 ## Окружение
 
 Скопируйте `.env.example` в `.env.local` и задайте значения:
@@ -47,6 +55,7 @@ data/
   products/*.json          # продукты и их марки
   documents.json           # документы для страницы /documents
 lib/                       # чтение/запись данных, типы
+nginx/                     # настройки nginx
 scripts/make-pdfs.mjs      # генерация плейсхолдер-PDF паспортов
 scripts/trim-partner-logos.mjs     # обрезка логотипов партнёров
 scripts/make-partner-dark-logos.mjs # тёмнотемные версии логотипов партнёров

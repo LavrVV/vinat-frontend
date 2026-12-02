@@ -50,7 +50,7 @@ export default async function DocumentsPage() {
                   href={doc.pdf}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-block rounded-md border border-red-600 px-4 py-2 text-sm font-medium text-red-600 transition-colors hover:bg-red-600 hover:text-white"
+                  className="mt-5 inline-block rounded-md border border-red-600 px-4 py-2 text-sm font-medium text-red-600 transition-colors bg-bg hover:bg-red-600 hover:text-white"
                 >
                   Открыть PDF
                 </a>

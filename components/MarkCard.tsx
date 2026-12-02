@@ -7,7 +7,7 @@ export default function MarkCard({ mark, contacts }: { mark: Mark; contacts: Con
   );
 
   return (
-    <article className="rounded-lg border border-line bg-bg p-6">
+    <article className="rounded-lg border border-line bg-surface p-6">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="text-lg font-bold">{mark.name}</h3>
@@ -39,7 +39,7 @@ export default function MarkCard({ mark, contacts }: { mark: Mark; contacts: Con
             href={mark.pdf}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md border border-red-600 px-4 py-2 text-sm font-medium text-red-600 transition-colors hover:bg-red-600 hover:text-white"
+            className="rounded-md border border-red-600 px-4 py-2 text-sm font-medium text-red-600 transition-colors bg-bg hover:bg-red-600 hover:text-white"
           >
             Паспорт PDF
           </a>
@@ -52,7 +52,7 @@ export default function MarkCard({ mark, contacts }: { mark: Mark; contacts: Con
         </a>
         <a
           href={`tel:${contacts.phoneHref}`}
-          className="rounded-md border border-line bg-surface px-4 py-2 text-sm font-medium transition-colors hover:border-brand hover:bg-brand hover:text-ink"
+          className="rounded-md border border-line bg-bg px-4 py-2 text-sm font-medium transition-colors hover:border-brand hover:bg-brand hover:text-ink"
         >
           {contacts.phone}
         </a>
